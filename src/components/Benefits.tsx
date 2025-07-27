@@ -53,7 +53,7 @@ const Benefits = () => {
         </div>
 
         {/* Benefits Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
           {benefits.map((benefit, index) => (
             <Card 
               key={index} 
@@ -74,7 +74,7 @@ const Benefits = () => {
         </div>
 
         {/* Guarantee Section */}
-        <div className="bg-gradient-to-r from-primary/10 to-accent/10 rounded-2xl p-8 md:p-12 text-center border border-primary/20">
+        {/* <div className="bg-gradient-to-r from-primary/10 to-accent/10 rounded-2xl p-8 md:p-12 text-center border border-primary/20">
           <div className="max-w-4xl mx-auto">
             <div className="flex items-center justify-center gap-2 mb-6">
               <Shield className="w-12 h-12 text-primary" />
@@ -105,7 +105,7 @@ const Benefits = () => {
               </div>
             </div>
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   );

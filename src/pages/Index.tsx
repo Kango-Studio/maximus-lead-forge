@@ -3,7 +3,6 @@ import About from "@/components/About";
 import Results from "@/components/Results";
 import HowItWorks from "@/components/HowItWorks";
 import Benefits from "@/components/Benefits";
-import Plans from "@/components/Plans";
 import ContactForm from "@/components/ContactForm";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
@@ -16,7 +15,7 @@ const Index = () => {
       <Results />
       <HowItWorks />
       <Benefits />
-      <Plans />
+      {/* <Plans /> */}
       <ContactForm />
       <FAQ />
       <Footer />

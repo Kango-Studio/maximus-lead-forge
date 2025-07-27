@@ -93,7 +93,7 @@ const ContactForm = () => {
                     type="tel"
                     required
                     className="mt-2 bg-input border-primary/20 focus:border-primary"
-                    placeholder="(11) 99999-9999"
+                    placeholder="(31) 99999-9999"
                   />
                 </div>
 
@@ -168,7 +168,7 @@ const ContactForm = () => {
                     </div>
                     <div>
                       <div className="font-semibold">WhatsApp</div>
-                      <div className="text-gray-400">(11) 99999-9999</div>
+                      <div className="text-gray-400">(31) 99639-9607</div>
                     </div>
                   </div>
                   

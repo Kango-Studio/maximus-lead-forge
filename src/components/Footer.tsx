@@ -1,5 +1,5 @@
 import { Instagram, Facebook, Youtube, MessageCircle, Zap, Shield, Award } from "lucide-react";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/logo-maximus.png";
 
 const Footer = () => {
   return (
@@ -50,7 +50,7 @@ const Footer = () => {
               <li><a href="#sobre" className="text-gray-400 hover:text-primary transition-colors">Sobre Nós</a></li>
               <li><a href="#resultados" className="text-gray-400 hover:text-primary transition-colors">Resultados</a></li>
               <li><a href="#metodologia" className="text-gray-400 hover:text-primary transition-colors">Metodologia</a></li>
-              <li><a href="#planos" className="text-gray-400 hover:text-primary transition-colors">Planos</a></li>
+              {/* <li><a href="#planos" className="text-gray-400 hover:text-primary transition-colors">Planos</a></li> */}
               <li><a href="#contato" className="text-gray-400 hover:text-primary transition-colors">Contato</a></li>
               <li><a href="#faq" className="text-gray-400 hover:text-primary transition-colors">FAQ</a></li>
             </ul>
@@ -62,7 +62,7 @@ const Footer = () => {
             <div className="space-y-3">
               <div>
                 <div className="font-semibold text-primary mb-1">WhatsApp</div>
-                <div className="text-gray-400">(11) 99999-9999</div>
+                <div className="text-gray-400">(31) 99639-9607</div>
               </div>
               <div>
                 <div className="font-semibold text-primary mb-1">E-mail</div>
@@ -109,7 +109,7 @@ const Footer = () => {
         <div className="py-6 border-t border-gray-800">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <div className="text-gray-400 text-sm">
-              © 2024 Maximus Training. Todos os direitos reservados.
+              © 2025 Maximus Training. Todos os direitos reservados.
             </div>
             
             <div className="text-gray-400 text-sm text-center md:text-right">

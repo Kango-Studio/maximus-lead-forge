@@ -1,7 +1,7 @@
 import { Zap, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-bg.jpg";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/logo-maximus.png";
 
 const Hero = () => {
   return (
