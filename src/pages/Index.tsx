@@ -6,10 +6,11 @@ import Benefits from "@/components/Benefits";
 import ContactForm from "@/components/ContactForm";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background overflow-x-hidden">
       <Hero />
       <About />
       <Results />
@@ -19,6 +20,7 @@ const Index = () => {
       <ContactForm />
       <FAQ />
       <Footer />
+      <WhatsAppButton />
     </div>
   );
 };

@@ -50,14 +50,33 @@ const Hero = () => {
         
         {/* CTA Buttons */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-          <Button className="btn-primary text-xl px-12 py-6 group">
-            <Zap className="w-6 h-6 mr-2 group-hover:rotate-12 transition-transform" />
-            QUERO COMEÇAR AGORA!
+          <Button
+            asChild
+            className="btn-primary text-xl px-12 py-6 group"
+          >
+            <a
+              href="https://wa.me/5531996399607?text=Ol%C3%A1!%20Quero%20come%C3%A7ar%20agora%20na%20Maximus%20Training!"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Zap className="w-6 h-6 mr-2 group-hover:rotate-12 transition-transform" />
+              QUERO COMEÇAR AGORA!
+            </a>
           </Button>
+
           
-          <Button variant="outline" className="btn-secondary text-lg px-8 py-4 group">
-            <Play className="w-5 h-5 mr-2 group-hover:scale-110 transition-transform" />
-            Ver Resultados
+          <Button
+            asChild
+            variant="outline"
+            className="btn-secondary text-lg px-8 py-4 group"
+          >
+            <a
+              href="#results"
+              rel="noopener noreferrer"
+            >
+              <Play className="w-5 h-5 mr-2 group-hover:scale-110 transition-transform" />
+              Ver Resultados
+            </a>
           </Button>
         </div>
         

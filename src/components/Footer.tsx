@@ -1,4 +1,5 @@
 import { Instagram, Facebook, Youtube, MessageCircle, Zap, Shield, Award } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 import logo from "@/assets/logo-maximus.png";
 
 const Footer = () => {
@@ -37,7 +38,7 @@ const Footer = () => {
                   <Youtube className="w-6 h-6 text-gray-400 group-hover:text-primary" />
                 </a>
                 <a href="#" className="bg-card p-3 rounded-lg hover:bg-primary/10 transition-colors group">
-                  <MessageCircle className="w-6 h-6 text-gray-400 group-hover:text-primary" />
+                  <FaWhatsapp className="w-6 h-6 text-gray-400 group-hover:text-primary" />
                 </a>
               </div>
             </div>
@@ -68,10 +69,10 @@ const Footer = () => {
                 <div className="font-semibold text-primary mb-1">E-mail</div>
                 <div className="text-gray-400">contato@maximustraining.com</div>
               </div>
-              <div>
+              {/* <div>
                 <div className="font-semibold text-primary mb-1">Horário</div>
                 <div className="text-gray-400">Seg-Sex: 6h às 22h<br />Sáb: 8h às 18h</div>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>

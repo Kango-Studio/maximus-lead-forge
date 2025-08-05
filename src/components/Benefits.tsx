@@ -31,7 +31,7 @@ const Benefits = () => {
     {
       icon: CheckCircle,
       title: "Motivação Contínua",
-      description: "Coaching motivacional para manter o foco e superar obstáculos"
+      description: "Suporte motivacional para manter o foco e superar obstáculos"
     }
   ];
 
