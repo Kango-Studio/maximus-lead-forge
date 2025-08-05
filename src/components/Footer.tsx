@@ -35,9 +35,6 @@ const Footer = () => {
                   <Facebook className="w-6 h-6 text-gray-400 group-hover:text-primary" />
                 </a>
                 <a href="#" className="bg-card p-3 rounded-lg hover:bg-primary/10 transition-colors group">
-                  <Youtube className="w-6 h-6 text-gray-400 group-hover:text-primary" />
-                </a>
-                <a href="#" className="bg-card p-3 rounded-lg hover:bg-primary/10 transition-colors group">
                   <FaWhatsapp className="w-6 h-6 text-gray-400 group-hover:text-primary" />
                 </a>
               </div>

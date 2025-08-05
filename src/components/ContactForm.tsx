@@ -45,7 +45,7 @@ const ContactForm = () => {
         <div className="grid lg:grid-cols-2 gap-6 md:gap-8 lg:gap-16 items-start">
           {/* Contact Form */}
           <Card className="bg-card border-primary/20">
-            <CardHeader className="text-center p-4 md:p-6 lg:p-8">
+            <CardHeader className="text-center p-4 md:p-6">
               <CardTitle className="text-xl md:text-2xl font-bold">
                 <span className="gradient-text">AVALIAÇÃO GRATUITA</span>
               </CardTitle>
@@ -54,7 +54,7 @@ const ContactForm = () => {
               </p>
             </CardHeader>
             
-            <CardContent className="p-4 md:p-6 lg:p-8">
+            <CardContent className="p-4 md:p-6">
               <form onSubmit={handleSubmit} className="space-y-4 md:space-y-6">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
