@@ -92,7 +92,7 @@ const ContactForm = () => {
   return (
     <section id="contato" className="section-padding bg-background scroll-mt-6">
       <div className="max-w-7xl mx-auto">
-        <div className="reveal text-center mb-10 md:mb-14 max-w-3xl mx-auto">
+        <div className="reveal section-motion-heading text-center mb-10 md:mb-14 max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-2 mb-4">
             <Zap className="w-6 h-6 md:w-8 md:h-8 text-primary" />
             <span className="text-primary font-bold text-base md:text-lg tracking-wider">COMECE AGORA</span>

@@ -10,10 +10,8 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const Index = () => {
   useEffect(() => {
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduce || CSS.supports("animation-timeline", "view()")) return;
+    if (!("IntersectionObserver" in window)) return;
 
-    document.documentElement.classList.add("motion");
     const nodes = document.querySelectorAll(".reveal, .reveal-stagger > *");
     const observer = new IntersectionObserver(
       (entries) => {
@@ -23,7 +21,7 @@ const Index = () => {
           observer.unobserve(entry.target);
         });
       },
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.16 },
+      { rootMargin: "0px 0px -8% 0px", threshold: 0 },
     );
     nodes.forEach((node) => observer.observe(node));
     return () => observer.disconnect();

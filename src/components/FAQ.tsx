@@ -40,7 +40,7 @@ const FAQ = () => {
     <section id="faq" className="section-padding bg-gradient-dark scroll-mt-6">
       <div className="max-w-4xl mx-auto">
         {/* Section Header */}
-        <div className="reveal text-center mb-16">
+        <div className="reveal section-motion-heading text-center mb-16">
           <div className="flex items-center justify-center gap-2 mb-4">
             <Zap className="w-8 h-8 text-primary" />
             <span className="text-primary font-bold text-lg tracking-wider">DÚVIDAS FREQUENTES</span>

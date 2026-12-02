@@ -11,7 +11,7 @@ const About = () => (
   <>
     <section id="sobre" aria-labelledby="science-title" className="section-padding scroll-mt-6 border-y border-white/10 bg-card">
       <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:gap-20">
-        <div className="reveal">
+        <div className="reveal section-motion-heading">
           <h2 id="science-title" className="editorial-title">
             Ciência aplicada <span className="text-primary">ao treinamento.</span>
           </h2>
@@ -42,7 +42,7 @@ const About = () => (
         <figure className="founder-portrait relative aspect-[4/5] overflow-hidden bg-card reveal">
           <img src={trainerImage} alt="Adailton Guilherme, fundador da Maximus Training" width="960" height="1280" loading="lazy" decoding="async" className="h-full w-full object-cover object-center" />
         </figure>
-        <div className="reveal">
+        <div className="reveal section-motion-heading">
           <h2 id="founder-title" className="editorial-title">Quem está por trás da Maximus?</h2>
           <p className="mt-6 text-xl font-bold text-primary">Adailton Guilherme</p>
           <p className="mt-1 text-muted-foreground">Fundador da Maximus Training</p>
@@ -60,7 +60,7 @@ const About = () => (
 export const FounderStory = () => (
   <section aria-labelledby="story-title" className="section-padding founder-story relative isolate overflow-hidden bg-primary text-primary-foreground">
     <div className="mx-auto grid max-w-7xl items-start gap-8 lg:grid-cols-2 lg:gap-20">
-      <h2 id="story-title" className="editorial-title reveal">Mais do que treinar,<br className="hidden sm:block" /> é sobre viver.</h2>
+      <h2 id="story-title" className="editorial-title reveal section-motion-heading">Mais do que treinar,<br className="hidden sm:block" /> é sobre viver.</h2>
       <blockquote className="reveal space-y-5 text-lg leading-relaxed md:text-xl">
         <p>Passei por um tratamento contra o câncer e vivi de perto o quanto a saúde, a força e a possibilidade de realizar atividades simples podem ganhar um significado completamente diferente.</p>
         <p>Essa experiência reforçou algo em que sempre acreditei: o treinamento físico precisa estar a serviço da vida.</p>
