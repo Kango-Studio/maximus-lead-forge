@@ -58,11 +58,12 @@ const FAQ = () => {
           {faqs.map((faq, index) => (
             <Card 
               key={index} 
-              className="bg-card border-primary/10 hover:border-primary/30 transition-all duration-300"
+              className="bg-card border-primary/10 hover:border-primary/30 transition-colors duration-200"
             >
               <CardContent className="p-0">
                 <button
                   onClick={() => toggleItem(index)}
+                  aria-expanded={openItem === index}
                   className="w-full p-6 text-left flex items-center justify-between group"
                 >
                   <h3 className="font-bold text-lg group-hover:text-primary transition-colors">
@@ -77,15 +78,21 @@ const FAQ = () => {
                   </div>
                 </button>
                 
-                {openItem === index && (
-                  <div className="px-6 pb-6">
-                    <div className="border-t border-gray-700 pt-4">
-                      <p className="text-gray-300 leading-relaxed">
-                        {faq.answer}
-                      </p>
+                <div
+                  className="faq-panel"
+                  data-open={openItem === index ? "true" : "false"}
+                  aria-hidden={openItem === index ? undefined : true}
+                >
+                  <div className="faq-panel-inner">
+                    <div className="px-6 pb-6">
+                      <div className="border-t border-gray-700 pt-4">
+                        <p className="text-gray-300 leading-relaxed">
+                          {faq.answer}
+                        </p>
+                      </div>
                     </div>
                   </div>
-                )}
+                </div>
               </CardContent>
             </Card>
           ))}

@@ -1,11 +1,38 @@
+import { useEffect, useRef } from "react";
 import { Zap, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-bg.jpg";
 import logo from "@/assets/logo-maximus.png";
 
+const streaks = [
+  { className: "left-[18%] rotate-[24deg]", delay: "0s" },
+  { className: "right-[22%] -rotate-[16deg]", delay: "0.9s" },
+  { className: "left-[62%] rotate-[8deg]", delay: "1.6s" },
+];
+
 const Hero = () => {
+  const sectionRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const section = sectionRef.current;
+    if (!section) return;
+
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (motion.matches) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => section.toggleAttribute("data-energy", entry.isIntersecting),
+      { threshold: 0.08 },
+    );
+    observer.observe(section);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-x-hidden py-16 md:py-20">
+    <section
+      ref={sectionRef}
+      className="relative min-h-screen flex items-center justify-center overflow-x-hidden py-16 md:py-20"
+    >
       {/* Background Image */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
@@ -14,11 +41,15 @@ const Hero = () => {
         }}
       />
       
-      {/* Energy Effects */}
-      <div className="absolute inset-0 opacity-30">
-        <div className="absolute top-1/4 left-1/4 w-2 h-32 bg-gradient-energy transform rotate-45 animate-pulse"></div>
-        <div className="absolute bottom-1/3 right-1/3 w-1 h-24 bg-gradient-energy transform -rotate-12 animate-pulse delay-300"></div>
-        <div className="absolute top-1/2 right-1/4 w-1.5 h-28 bg-gradient-energy transform rotate-12 animate-pulse delay-700"></div>
+      <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+        {streaks.map((streak) => (
+          <div key={streak.delay} className={`absolute top-0 h-full w-0.5 ${streak.className}`}>
+            <div
+              className="energy-streak h-28 w-full bg-gradient-energy"
+              style={{ animationDelay: streak.delay }}
+            />
+          </div>
+        ))}
       </div>
       
       {/* Content */}
@@ -30,9 +61,9 @@ const Hero = () => {
         
         {/* Main Headline */}
         <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mb-6 leading-[1.05] text-balance">
-          TRANSFORME SEU <span className="gradient-text">CORPO</span>
+          TRANSFORME SEU <span className="energy-word" data-text="CORPO">CORPO</span>
           <br />
-          SUPERE SEUS <span className="gradient-text">LIMITES</span>
+          SUPERE SEUS <span className="energy-word" data-text="LIMITES">LIMITES</span>
         </h1>
         
         {/* Subheadline */}
