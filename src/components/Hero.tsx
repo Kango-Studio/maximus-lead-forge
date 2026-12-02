@@ -60,15 +60,14 @@ const Hero = () => {
         </div>
         
         {/* Main Headline */}
-        <h1 className="hero-enter-title text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mb-6 leading-[1.05] text-balance">
-          TRANSFORME SEU <span className="energy-word" data-text="CORPO">CORPO</span>
-          <br />
-          SUPERE SEUS <span className="energy-word" data-text="LIMITES">LIMITES</span>
+        <h1 className="hero-enter-title text-4xl sm:text-5xl md:text-6xl lg:text-6xl font-black mb-6 leading-[1.05] text-balance">
+          Ciência aplicada ao treinamento.
+          <span className="mt-2 block text-primary">Resultados construídos naturalmente.</span>
         </h1>
         
         {/* Subheadline */}
         <p className="hero-enter text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto leading-relaxed" style={{ animationDelay: "200ms" }}>
-          Treino personalizado, com ciência aplicada a cada decisão e acompanhamento para construir resultados naturalmente.
+          Treino personalizado e acompanhamento para evoluir no seu ritmo, de acordo com seus objetivos.
         </p>
         
         {/* CTA Buttons */}
@@ -78,12 +77,10 @@ const Hero = () => {
             className="btn-primary text-base sm:text-lg md:text-xl px-6 sm:px-10 py-6 group w-full sm:w-auto"
           >
             <a
-              href="https://wa.me/5531996399607?text=Ol%C3%A1!%20Quero%20come%C3%A7ar%20agora%20na%20Maximus%20Training!"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#contato"
             >
               <Zap className="w-6 h-6 mr-2 group-hover:rotate-12 transition-transform" />
-              QUERO COMEÇAR AGORA!
+              Quero minha avaliação gratuita
             </a>
           </Button>
 

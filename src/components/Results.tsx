@@ -1,7 +1,7 @@
-import { Star, Quote, Zap, MessageCircle, TrendingUp, Users, Clock, Award } from "lucide-react";
+import { Star, Quote, Zap, MessageCircle, ZoomIn } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import transformationImage from "@/assets/adailton-peso.jpg";
-import { useState, useEffect } from "react";
+import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 
 // Feedback Images
 import fb1 from "@/assets/feedbacks/fb1.jpg";
@@ -42,44 +42,7 @@ const testimonials = [
   }
 ];
 
-const stats = [
-  {
-    icon: TrendingUp,
-    value: "-15kg",
-    label: "Média de Perda de Peso",
-    description: "Resultado médio dos alunos"
-  },
-  {
-    icon: Award,
-    value: "+25%",
-    label: "Aumento de Força",
-    description: "Ganho de força muscular"
-  },
-  {
-    icon: Clock,
-    value: "4 Sem",
-    label: "Primeiros Resultados",
-    description: "Tempo para ver mudanças"
-  },
-  {
-    icon: Users,
-    value: "100%",
-    label: "Satisfação",
-    description: "Alunos satisfeitos"
-  }
-];
-
 const Results = () => {
-  const [currentSlide, setCurrentSlide] = useState(0);
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentSlide((prev) => (prev + 1) % 2); // Apenas 2 slides
-    }, 3000); // Muda a cada 3 segundos
-
-    return () => clearInterval(interval);
-  }, []);
-
   return (
     <section id="results" className="section-padding bg-gradient-dark scroll-mt-6">
       <div className="max-w-7xl mx-auto">
@@ -99,94 +62,49 @@ const Results = () => {
           </p>
         </div>
 
-        {/* Before/After + Stats */}
-        <div className="reveal-stagger grid lg:grid-cols-2 gap-14 items-center mb-20">
-          {/* Before/After Gallery */}
-          <div className="flex flex-col items-center lg:items-start pb-8">
-            <div className="relative w-full max-w-sm aspect-square">
-              <img
-                src={transformationImage}
-                alt="Transformação antes e depois"
-                className="w-full h-full object-cover rounded-2xl energy-glow"
-                style={{
-                  boxShadow: "0 0 30px hsl(45 100% 50% / 0.10), 0 0 60px hsl(45 100% 60% / 0.25)",
-                }}
-              />
-              <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 bg-primary text-black px-4 sm:px-6 py-3 rounded-lg font-black text-sm sm:text-base text-center shadow-glow max-w-[92%]">
-                RESULTADO EM 12 SEMANAS
-              </div>
-            </div>
-          </div>
+        <div className="grid gap-10 mb-16 lg:grid-cols-[1fr_2fr] lg:gap-14">
+          <figure className="reveal self-start">
+            <img
+              src={transformationImage}
+              alt="Registro fotográfico de uma transformação Maximus Training"
+              width="960"
+              height="1280"
+              loading="lazy"
+              decoding="async"
+              className="h-auto w-full rounded-xl"
+            />
+            <figcaption className="mt-3 text-sm text-muted-foreground">
+              Registro de transformação Maximus Training
+            </figcaption>
+          </figure>
 
-          {/* Stats */}
-          <div className="grid grid-cols-2 gap-6">
-            {stats.map((stat, index) => (
-              <div key={index} className="bg-card border border-primary/15 rounded-xl p-6 text-center shadow-lg hover:shadow-energy transition-shadow duration-300">
-                <div className="flex justify-center mb-3">
-                  <div className="bg-primary/10 rounded-full p-3">
-                    <stat.icon className="w-6 h-6 text-primary" />
-                  </div>
-                </div>
-                <div className="text-3xl font-black text-primary mb-2">{stat.value}</div>
-                <div className="text-gray-300 font-semibold text-sm mb-1">{stat.label}</div>
-                <div className="text-gray-500 text-xs">{stat.description}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Feedback Images Carousel */}
-        <div className="reveal mb-20">
-          <div className="text-center mb-12">
-            <h3 className="text-2xl font-bold mb-4">Feedbacks Reais dos Alunos</h3>
-            <p className="text-gray-300">Veja as transformações documentadas pelos nossos alunos</p>
-          </div>
-          
-          <div className="w-full overflow-hidden">
-            <div className="relative overflow-hidden rounded-3xl shadow-2xl border border-primary/10">
-              <div 
-                className="flex transition-transform duration-700 ease-in-out"
-                style={{ transform: `translateX(-${currentSlide * 100}%)` }}
-              >
-                {/* Primeiro grupo de imagens */}
-                <div className="w-full flex-shrink-0">
-                  <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6 p-4 md:p-8 bg-gradient-to-br from-card to-card/80">
-                    {imageFeedbacks.slice(0, 4).map((img, idx) => (
-                      <div
-                        key={idx}
-                        className="group aspect-square rounded-2xl overflow-hidden shadow-xl hover:shadow-energy transition-all duration-500 hover:scale-105 border border-primary/5"
-                      >
-                        <img
-                          src={img}
-                          alt={`Feedback real ${idx + 1}`}
-                          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                          style={{ background: "#191919" }}
-                        />
-                      </div>
-                    ))}
-                  </div>
-                </div>
-                
-                {/* Segundo grupo de imagens */}
-                <div className="w-full flex-shrink-0">
-                  <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6 p-4 md:p-8 bg-gradient-to-br from-card to-card/80">
-                    {[...imageFeedbacks.slice(4, 6), ...imageFeedbacks.slice(0, 2)].map((img, idx) => (
-                      <div
-                        key={idx}
-                        className="group aspect-square rounded-2xl overflow-hidden shadow-xl hover:shadow-energy transition-all duration-500 hover:scale-105 border border-primary/5"
-                      >
-                        <img
-                          src={img}
-                          alt={`Feedback real ${idx + 5}`}
-                          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                          style={{ background: "#191919" }}
-                        />
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div className="reveal">
+            <h3 className="text-2xl font-bold">Feedbacks reais dos alunos</h3>
+            <p className="mt-2 mb-5 text-muted-foreground">Toque em um relato para ler a imagem completa.</p>
+            <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+              {imageFeedbacks.map((img, index) => {
+                const label = `Feedback de aluno ${index + 1}`;
+                return (
+                  <li key={img}>
+                    <Dialog>
+                      <DialogTrigger asChild>
+                        <button type="button" className="group relative block w-full overflow-hidden rounded-xl border border-white/15 bg-card text-left hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" aria-label={`Ampliar ${label.toLowerCase()}`}>
+                          <img src={img} alt="" loading="lazy" decoding="async" className="aspect-[4/3] w-full object-cover object-top" />
+                          <span className="flex min-h-11 items-center justify-between gap-2 px-3 text-sm font-semibold group-hover:text-primary">
+                            {label}
+                            <ZoomIn className="size-4 shrink-0" aria-hidden="true" />
+                          </span>
+                        </button>
+                      </DialogTrigger>
+                      <DialogContent aria-describedby={undefined} className="max-h-[92dvh] w-[calc(100%-1.5rem)] max-w-2xl overflow-auto rounded-xl motion-reduce:animate-none">
+                        <DialogTitle className="pr-8">{label}</DialogTitle>
+                        <img src={img} alt={`Captura de tela do ${label.toLowerCase()}`} className="mx-auto h-auto max-w-full" />
+                      </DialogContent>
+                    </Dialog>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
         </div>
 

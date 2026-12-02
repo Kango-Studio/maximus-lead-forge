@@ -6,7 +6,6 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { useToast } from "@/hooks/use-toast";
 
 const WHATSAPP_NUMBER = "5531996399607";
 
@@ -17,13 +16,6 @@ const goals = [
   { value: "performance", label: "Melhorar performance" },
   { value: "saude", label: "Saúde e bem-estar" },
   { value: "competicao", label: "Preparação para competição" },
-] as const;
-
-const modalities = [
-  { value: "online", label: "Online" },
-  { value: "presencial", label: "Presencial" },
-  { value: "consultoria", label: "Consultoria VIP" },
-  { value: "nao-sei", label: "Ainda não sei" },
 ] as const;
 
 const steps = [
@@ -44,12 +36,8 @@ const steps = [
 const fieldClass = "mt-2 h-12 bg-input border-primary/20 focus:border-primary";
 
 const ContactForm = () => {
-  const { toast } = useToast();
   const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
-  const [phone, setPhone] = useState("");
   const [goal, setGoal] = useState("");
-  const [modality, setModality] = useState("");
   const [goalError, setGoalError] = useState("");
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -62,31 +50,17 @@ const ContactForm = () => {
     }
 
     const goalLabel = goals.find((item) => item.value === goal)?.label ?? goal;
-    const modalityLabel = modalities.find((item) => item.value === modality)?.label;
 
     const message = [
       "Olá! Quero minha avaliação gratuita na Maximus Training.",
       "",
       `Nome: ${name.trim()}`,
-      `WhatsApp: ${phone.trim()}`,
-      `E-mail: ${email.trim()}`,
       `Objetivo: ${goalLabel}`,
-      modalityLabel ? `Modalidade: ${modalityLabel}` : null,
     ]
-      .filter((line) => line !== null)
       .join("\n");
 
     const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-    const opened = window.open(url, "_blank", "noopener,noreferrer");
-
-    if (!opened) {
-      window.location.href = url;
-    }
-
-    toast({
-      title: "WhatsApp aberto",
-      description: "Sua mensagem já está preenchida. É só enviar.",
-    });
+    window.location.assign(url);
   };
 
   return (
@@ -120,116 +94,60 @@ const ContactForm = () => {
               <form onSubmit={handleSubmit} className="space-y-5">
                 <div>
                   <Label htmlFor="name" className="text-sm font-semibold text-gray-300">
-                    Nome completo *
+                    Seu nome *
                   </Label>
                   <Input
                     id="name"
                     name="name"
                     type="text"
                     required
+                    pattern=".*\S.*"
                     autoComplete="name"
                     value={name}
                     onChange={(event) => setName(event.target.value)}
                     className={fieldClass}
-                    placeholder="Seu nome completo"
+                    placeholder="Como podemos chamar você?"
                   />
                 </div>
 
-                <div className="grid sm:grid-cols-2 gap-4">
-                  <div>
-                    <Label htmlFor="phone" className="text-sm font-semibold text-gray-300">
-                      WhatsApp *
-                    </Label>
-                    <Input
-                      id="phone"
-                      name="phone"
-                      type="tel"
-                      required
-                      autoComplete="tel"
-                      inputMode="tel"
-                      value={phone}
-                      onChange={(event) => setPhone(event.target.value)}
-                      className={fieldClass}
-                      placeholder="(31) 99999-9999"
-                    />
-                  </div>
-
-                  <div>
-                    <Label htmlFor="email" className="text-sm font-semibold text-gray-300">
-                      E-mail *
-                    </Label>
-                    <Input
-                      id="email"
-                      name="email"
-                      type="email"
-                      required
-                      autoComplete="email"
-                      value={email}
-                      onChange={(event) => setEmail(event.target.value)}
-                      className={fieldClass}
-                      placeholder="seu@email.com"
-                    />
-                  </div>
-                </div>
-
-                <div className="grid sm:grid-cols-2 gap-4">
-                  <div>
-                    <Label htmlFor="goal" className="text-sm font-semibold text-gray-300">
-                      Objetivo principal *
-                    </Label>
-                    <Select
-                      value={goal || undefined}
-                      onValueChange={(value) => {
-                        setGoal(value);
-                        setGoalError("");
-                      }}
+                <div>
+                  <Label htmlFor="goal" className="text-sm font-semibold text-gray-300">
+                    Objetivo principal *
+                  </Label>
+                  <Select
+                    value={goal || undefined}
+                    onValueChange={(value) => {
+                      setGoal(value);
+                      setGoalError("");
+                    }}
+                  >
+                    <SelectTrigger
+                      id="goal"
+                      aria-invalid={goalError ? true : undefined}
+                      aria-describedby={goalError ? "goal-error" : undefined}
+                      className={`${fieldClass} ${goalError ? "border-destructive" : ""}`}
                     >
-                      <SelectTrigger
-                        id="goal"
-                        aria-invalid={goalError ? true : undefined}
-                        aria-describedby={goalError ? "goal-error" : undefined}
-                        className={`${fieldClass} ${goalError ? "border-destructive" : ""}`}
-                      >
-                        <SelectValue placeholder="Selecione seu objetivo" />
-                      </SelectTrigger>
-                      <SelectContent>
-                        {goals.map((item) => (
-                          <SelectItem key={item.value} value={item.value}>
-                            {item.label}
-                          </SelectItem>
-                        ))}
-                      </SelectContent>
-                    </Select>
-                    {goalError ? (
-                      <p id="goal-error" className="mt-2 text-sm text-destructive">
-                        {goalError}
-                      </p>
-                    ) : null}
-                  </div>
-
-                  <div>
-                    <Label htmlFor="modality" className="text-sm font-semibold text-gray-300">
-                      Modalidade preferida
-                    </Label>
-                    <Select value={modality || undefined} onValueChange={setModality}>
-                      <SelectTrigger id="modality" className={fieldClass}>
-                        <SelectValue placeholder="Como prefere treinar?" />
-                      </SelectTrigger>
-                      <SelectContent>
-                        {modalities.map((item) => (
-                          <SelectItem key={item.value} value={item.value}>
-                            {item.label}
-                          </SelectItem>
-                        ))}
-                      </SelectContent>
-                    </Select>
-                  </div>
+                      <SelectValue placeholder="Selecione seu objetivo" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      {goals.map((item) => (
+                        <SelectItem key={item.value} value={item.value}>
+                          {item.label}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+                  {goalError ? (
+                    <p id="goal-error" className="mt-2 text-sm text-destructive">
+                      {goalError}
+                    </p>
+                  ) : null}
                 </div>
 
                 <div className="pt-1">
                   <Button type="submit" className="btn-primary w-full text-base md:text-lg py-6">
                     <FaWhatsapp className="w-5 h-5" />
-                    Enviar no WhatsApp
+                    Continuar no WhatsApp
                   </Button>
                   <p className="mt-3 text-center text-sm text-gray-400">
                     Abre uma conversa com a mensagem já escrita. Nada é enviado sozinho.
