@@ -84,7 +84,7 @@ const Results = () => {
     <section id="results" className="section-padding bg-gradient-dark scroll-mt-6">
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
-        <div className="text-center mb-20">
+        <div className="reveal text-center mb-20">
           <div className="flex items-center justify-center gap-2 mb-4">
             <Zap className="w-8 h-8 text-primary" />
             <span className="text-primary font-bold text-lg tracking-wider uppercase">
@@ -100,7 +100,7 @@ const Results = () => {
         </div>
 
         {/* Before/After + Stats */}
-        <div className="grid lg:grid-cols-2 gap-14 items-center mb-20">
+        <div className="reveal-stagger grid lg:grid-cols-2 gap-14 items-center mb-20">
           {/* Before/After Gallery */}
           <div className="flex flex-col items-center lg:items-start pb-8">
             <div className="relative w-full max-w-sm aspect-square">
@@ -136,7 +136,7 @@ const Results = () => {
         </div>
 
         {/* Feedback Images Carousel */}
-        <div className="mb-20">
+        <div className="reveal mb-20">
           <div className="text-center mb-12">
             <h3 className="text-2xl font-bold mb-4">Feedbacks Reais dos Alunos</h3>
             <p className="text-gray-300">Veja as transformações documentadas pelos nossos alunos</p>
@@ -191,7 +191,7 @@ const Results = () => {
         </div>
 
         {/* Testimonials + WhatsApp Feedback */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
+        <div className="reveal-stagger grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
           {testimonials.map((testimonial, index) => (
             <Card key={index} className="bg-card border-primary/15 hover:border-primary/30 transition-all duration-300 hover:shadow-glow shadow-lg">
               <CardContent className="p-6">

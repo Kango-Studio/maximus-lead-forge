@@ -40,7 +40,7 @@ const About = () => {
   return (
     <section id="sobre" className="section-padding bg-gradient-dark scroll-mt-6">
       <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-12 md:mb-16">
+        <div className="reveal text-center mb-12 md:mb-16">
           <div className="flex items-center justify-center gap-2 mb-4">
             <Zap className="w-8 h-8 text-primary" />
             <span className="text-primary font-bold text-lg tracking-wider uppercase">
@@ -55,7 +55,7 @@ const About = () => {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-[16rem_minmax(0,1fr)] gap-8 lg:gap-16 items-center">
+        <div className="reveal-stagger grid lg:grid-cols-[16rem_minmax(0,1fr)] gap-8 lg:gap-16 items-center">
           <img
             src={trainerImage}
             alt="Adailton, treinador da Maximus Training"
@@ -77,7 +77,7 @@ const About = () => {
           </div>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8 lg:gap-12 mt-14 md:mt-20">
+        <div className="reveal-stagger grid md:grid-cols-3 gap-8 lg:gap-12 mt-14 md:mt-20">
           {chapters.map((chapter) => (
             <p key={chapter} className="text-base md:text-lg text-gray-300 leading-relaxed max-w-prose">
               {chapter}
@@ -85,14 +85,14 @@ const About = () => {
           ))}
         </div>
 
-        <div className="max-w-3xl mt-14 md:mt-20">
+        <div className="reveal max-w-3xl mt-14 md:mt-20">
           <h3 className="text-2xl font-bold mb-4">Transformação é nosso DNA</h3>
           <p className="text-lg text-gray-300 leading-relaxed">
             Na Maximus Training, cada treino é estrategicamente desenhado para maximizar seus resultados. Nossa metodologia combina técnicas avançadas com acompanhamento humanizado, garantindo que você alcance seu melhor potencial.
           </p>
         </div>
 
-        <div className="grid sm:grid-cols-2 xl:grid-cols-4 gap-5 mt-12 md:mt-16">
+        <div className="reveal-stagger grid sm:grid-cols-2 xl:grid-cols-4 gap-5 mt-12 md:mt-16">
           {credentials.map((credential) => (
             <div
               key={credential.title}

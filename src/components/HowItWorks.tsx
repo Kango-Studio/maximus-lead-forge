@@ -33,7 +33,7 @@ const HowItWorks = () => {
     <section id="metodologia" className="section-padding bg-gradient-dark scroll-mt-6">
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
-        <div className="text-center mb-16">
+        <div className="reveal text-center mb-16">
           <div className="flex items-center justify-center gap-2 mb-4">
             <Zap className="w-8 h-8 text-primary" />
             <span className="text-primary font-bold text-lg tracking-wider">METODOLOGIA</span>
@@ -47,7 +47,7 @@ const HowItWorks = () => {
         </div>
 
         {/* Steps Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="reveal-stagger grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {steps.map((step, index) => (
             <Card 
               key={index} 
@@ -74,7 +74,7 @@ const HowItWorks = () => {
         </div>
 
         {/* CTA Section */}
-        <div className="text-center mt-16 p-8 bg-card rounded-2xl border border-primary/20">
+        <div className="reveal text-center mt-16 p-8 bg-card rounded-2xl border border-primary/20">
           <h3 className="text-2xl font-bold mb-4">
             Pronto para começar sua <span className="text-primary">transformação?</span>
           </h3>

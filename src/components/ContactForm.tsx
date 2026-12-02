@@ -92,7 +92,7 @@ const ContactForm = () => {
   return (
     <section id="contato" className="section-padding bg-background scroll-mt-6">
       <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-10 md:mb-14 max-w-3xl mx-auto">
+        <div className="reveal text-center mb-10 md:mb-14 max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-2 mb-4">
             <Zap className="w-6 h-6 md:w-8 md:h-8 text-primary" />
             <span className="text-primary font-bold text-base md:text-lg tracking-wider">COMECE AGORA</span>
@@ -105,7 +105,7 @@ const ContactForm = () => {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <div className="reveal-stagger grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           <Card className="lg:col-span-7 bg-card border-primary/20">
             <CardHeader className="text-center px-5 pt-6 pb-2 md:px-8 md:pt-8">
               <CardTitle className="text-xl md:text-2xl font-bold">

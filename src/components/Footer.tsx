@@ -7,7 +7,7 @@ const Footer = () => {
     <footer className="bg-black border-t border-primary/20">
       <div className="max-w-7xl mx-auto px-4">
         {/* Main Footer Content */}
-        <div className="py-16 grid md:grid-cols-4 gap-8">
+        <div className="reveal-stagger py-16 grid md:grid-cols-4 gap-8">
           {/* Brand Column */}
           <div className="md:col-span-2">
             <div className="mb-6">
@@ -92,7 +92,7 @@ const Footer = () => {
         </div>
 
         {/* Certifications & Guarantees */}
-        <div className="py-8 border-t border-gray-800">
+        <div className="reveal py-8 border-t border-gray-800">
           <div className="grid md:grid-cols-3 gap-6 text-center">
             <div className="flex items-center justify-center gap-3">
               <Shield className="w-8 h-8 text-primary" />

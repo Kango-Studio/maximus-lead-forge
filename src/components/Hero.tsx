@@ -55,32 +55,32 @@ const Hero = () => {
       {/* Content */}
       <div className="relative z-10 text-center max-w-6xl mx-auto px-4 sm:px-6 w-full">
         {/* Logo */}
-        <div className="mb-8">
+        <div className="hero-enter mb-8">
           <img src={logo} alt="Maximus Training" className="h-20 mx-auto mb-4 drop-shadow-lg" />
         </div>
         
         {/* Main Headline */}
-        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mb-6 leading-[1.05] text-balance">
+        <h1 className="hero-enter-title text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mb-6 leading-[1.05] text-balance">
           TRANSFORME SEU <span className="energy-word" data-text="CORPO">CORPO</span>
           <br />
           SUPERE SEUS <span className="energy-word" data-text="LIMITES">LIMITES</span>
         </h1>
         
         {/* Subheadline */}
-        <p className="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto leading-relaxed">
+        <p className="hero-enter text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto leading-relaxed" style={{ animationDelay: "200ms" }}>
           Treinos 100% personalizados que entregam resultados reais. 
           Acompanhamento exclusivo com metodologia comprovada.
         </p>
         
         {/* Energy Badge */}
-        <div className="flex items-center justify-center gap-2 mb-10">
+        <div className="hero-enter flex items-center justify-center gap-2 mb-10" style={{ animationDelay: "280ms" }}>
           <Zap className="w-6 h-6 text-primary animate-pulse" />
           <span className="text-primary font-bold text-lg">PERFORMANCE MÁXIMA GARANTIDA</span>
           <Zap className="w-6 h-6 text-primary animate-pulse" />
         </div>
         
         {/* CTA Buttons */}
-        <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 sm:gap-6">
+        <div className="hero-enter flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 sm:gap-6" style={{ animationDelay: "360ms" }}>
           <Button
             asChild
             className="btn-primary text-base sm:text-lg md:text-xl px-6 sm:px-10 py-6 group w-full sm:w-auto"
@@ -112,7 +112,7 @@ const Hero = () => {
         </div>
         
         {/* Stats */}
-        <div className="grid grid-cols-3 gap-3 sm:gap-8 mt-12 md:mt-16 pt-8 border-t border-gray-700">
+        <div className="hero-enter grid grid-cols-3 gap-3 sm:gap-8 mt-12 md:mt-16 pt-8 border-t border-gray-700" style={{ animationDelay: "440ms" }}>
           <div className="text-center">
             <div className="text-2xl sm:text-3xl md:text-4xl font-black text-primary mb-2">500+</div>
             <div className="text-gray-400 font-medium text-xs sm:text-base leading-tight">Transformações</div>

@@ -40,7 +40,7 @@ const FAQ = () => {
     <section id="faq" className="section-padding bg-gradient-dark scroll-mt-6">
       <div className="max-w-4xl mx-auto">
         {/* Section Header */}
-        <div className="text-center mb-16">
+        <div className="reveal text-center mb-16">
           <div className="flex items-center justify-center gap-2 mb-4">
             <Zap className="w-8 h-8 text-primary" />
             <span className="text-primary font-bold text-lg tracking-wider">DÚVIDAS FREQUENTES</span>
@@ -54,7 +54,7 @@ const FAQ = () => {
         </div>
 
         {/* FAQ Items */}
-        <div className="space-y-4">
+        <div className="reveal-stagger space-y-4">
           {faqs.map((faq, index) => (
             <Card 
               key={index} 
@@ -99,7 +99,7 @@ const FAQ = () => {
         </div>
 
         {/* Still have questions CTA */}
-        <div className="text-center mt-12 p-8 bg-card rounded-2xl border border-primary/20">
+        <div className="reveal text-center mt-12 p-8 bg-card rounded-2xl border border-primary/20">
           <h3 className="text-xl font-bold mb-4">
             Ainda tem dúvidas?
           </h3>

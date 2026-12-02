@@ -39,7 +39,7 @@ const Benefits = () => {
     <section className="section-padding bg-background">
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
-        <div className="text-center mb-16">
+        <div className="reveal text-center mb-16">
           <div className="flex items-center justify-center gap-2 mb-4">
             <Zap className="w-8 h-8 text-primary" />
             <span className="text-primary font-bold text-lg tracking-wider">DIFERENCIAIS</span>
@@ -53,7 +53,7 @@ const Benefits = () => {
         </div>
 
         {/* Benefits Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
+        <div className="reveal-stagger grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
           {benefits.map((benefit, index) => (
             <Card 
               key={index} 
