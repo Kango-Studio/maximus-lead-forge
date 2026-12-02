@@ -1,9 +1,8 @@
 import { useEffect } from "react";
 import Hero from "@/components/Hero";
-import About from "@/components/About";
+import About, { FounderStory } from "@/components/About";
 import Results from "@/components/Results";
 import HowItWorks from "@/components/HowItWorks";
-import Benefits from "@/components/Benefits";
 import ContactForm from "@/components/ContactForm";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
@@ -35,9 +34,9 @@ const Index = () => {
       <main>
         <Hero />
         <About />
+        <FounderStory />
         <Results />
         <HowItWorks />
-        <Benefits />
         <ContactForm />
         <FAQ />
       </main>

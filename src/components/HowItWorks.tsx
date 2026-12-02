@@ -42,7 +42,7 @@ const HowItWorks = () => {
             COMO FUNCIONA O <span className="gradient-text">MÉTODO MAXIMUS</span>
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-            Nossa metodologia comprovada que já transformou mais de 500 pessoas
+            Da avaliação inicial aos ajustes do treino, cada etapa considera seus objetivos e seu progresso.
           </p>
         </div>
 

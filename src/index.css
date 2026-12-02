@@ -148,3 +148,59 @@ All colors MUST be HSL.
 html {
   scroll-behavior: smooth;
 }
+::selection {
+  background: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+}
+
+.founder-story ::selection {
+  background: hsl(var(--primary-foreground));
+  color: hsl(var(--primary));
+}
+
+.editorial-title {
+  font-size: clamp(2.3rem, 5.9vw, 5.5rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  line-height: 0.99;
+  text-wrap: balance;
+}
+
+.editorial-copy {
+  color: hsl(var(--muted-foreground));
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  max-width: 65ch;
+}
+
+.founder-portrait::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  box-shadow: inset 0 -2.75rem 4.5rem hsl(0 0% 0% / 0.27);
+  pointer-events: none;
+}
+
+.founder-story::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  background: linear-gradient(115deg, transparent 0 43%, hsl(48 100% 75% / 0.55) 43% 63%, transparent 63%);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .founder-story::before {
+      animation: story-light linear both;
+      animation-timeline: view();
+      animation-range: entry 0% exit 100%;
+    }
+  }
+}
+
+@keyframes story-light {
+  from { transform: translateX(-36%); opacity: 0.45; }
+  to { transform: translateX(36%); opacity: 0.8; }
+}

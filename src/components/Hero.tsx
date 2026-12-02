@@ -68,16 +68,8 @@ const Hero = () => {
         
         {/* Subheadline */}
         <p className="hero-enter text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto leading-relaxed" style={{ animationDelay: "200ms" }}>
-          Treinos 100% personalizados que entregam resultados reais. 
-          Acompanhamento exclusivo com metodologia comprovada.
+          Treino personalizado, com ciência aplicada a cada decisão e acompanhamento para construir resultados naturalmente.
         </p>
-        
-        {/* Energy Badge */}
-        <div className="hero-enter flex items-center justify-center gap-2 mb-10" style={{ animationDelay: "280ms" }}>
-          <Zap className="w-6 h-6 text-primary animate-pulse" />
-          <span className="text-primary font-bold text-lg">PERFORMANCE MÁXIMA GARANTIDA</span>
-          <Zap className="w-6 h-6 text-primary animate-pulse" />
-        </div>
         
         {/* CTA Buttons */}
         <div className="hero-enter flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 sm:gap-6" style={{ animationDelay: "360ms" }}>
@@ -110,22 +102,7 @@ const Hero = () => {
             </a>
           </Button>
         </div>
-        
-        {/* Stats */}
-        <div className="hero-enter grid grid-cols-3 gap-3 sm:gap-8 mt-12 md:mt-16 pt-8 border-t border-gray-700" style={{ animationDelay: "440ms" }}>
-          <div className="text-center">
-            <div className="text-2xl sm:text-3xl md:text-4xl font-black text-primary mb-2">500+</div>
-            <div className="text-gray-400 font-medium text-xs sm:text-base leading-tight">Transformações</div>
-          </div>
-          <div className="text-center">
-            <div className="text-2xl sm:text-3xl md:text-4xl font-black text-primary mb-2">95%</div>
-            <div className="text-gray-400 font-medium text-xs sm:text-base leading-tight">Taxa de Sucesso</div>
-          </div>
-          <div className="text-center">
-            <div className="text-2xl sm:text-3xl md:text-4xl font-black text-primary mb-2">5 Anos</div>
-            <div className="text-gray-400 font-medium text-xs sm:text-base leading-tight">Experiência</div>
-          </div>
-        </div>
+
       </div>
     </section>
   );
