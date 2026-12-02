@@ -81,7 +81,7 @@ const Results = () => {
   }, []);
 
   return (
-    <section id="results" className="section-padding bg-gradient-dark">
+    <section id="results" className="section-padding bg-gradient-dark scroll-mt-6">
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-20">
@@ -102,17 +102,17 @@ const Results = () => {
         {/* Before/After + Stats */}
         <div className="grid lg:grid-cols-2 gap-14 items-center mb-20">
           {/* Before/After Gallery */}
-          <div className="flex flex-col items-center lg:items-start">
-            <div className="relative w-80 h-80">
+          <div className="flex flex-col items-center lg:items-start pb-8">
+            <div className="relative w-full max-w-sm aspect-square">
               <img
                 src={transformationImage}
                 alt="Transformação antes e depois"
-                className="w-80 h-80 object-cover rounded-2xl energy-glow"
+                className="w-full h-full object-cover rounded-2xl energy-glow"
                 style={{
                   boxShadow: "0 0 30px hsl(45 100% 50% / 0.10), 0 0 60px hsl(45 100% 60% / 0.25)",
                 }}
               />
-              <div className="absolute -bottom-6 left-1/2 -translate-x-1/2 bg-primary text-black px-8 py-4 rounded-lg font-black text-xl shadow-glow">
+              <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 bg-primary text-black px-4 sm:px-6 py-3 rounded-lg font-black text-sm sm:text-base text-center shadow-glow max-w-[92%]">
                 RESULTADO EM 12 SEMANAS
               </div>
             </div>
@@ -143,7 +143,7 @@ const Results = () => {
           </div>
           
           <div className="w-full overflow-hidden">
-            <div className="relative overflow-hidden rounded-3xl shadow-2xl border border-primary/10 mx-4">
+            <div className="relative overflow-hidden rounded-3xl shadow-2xl border border-primary/10">
               <div 
                 className="flex transition-transform duration-700 ease-in-out"
                 style={{ transform: `translateX(-${currentSlide * 100}%)` }}
@@ -191,7 +191,7 @@ const Results = () => {
         </div>
 
         {/* Testimonials + WhatsApp Feedback */}
-        <div className="grid md:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
           {testimonials.map((testimonial, index) => (
             <Card key={index} className="bg-card border-primary/15 hover:border-primary/30 transition-all duration-300 hover:shadow-glow shadow-lg">
               <CardContent className="p-6">

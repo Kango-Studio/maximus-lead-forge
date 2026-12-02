@@ -32,7 +32,7 @@ const credentials = [
 
 const About = () => {
   return (
-    <section className="section-padding bg-gradient-dark">
+    <section id="sobre" className="section-padding bg-gradient-dark scroll-mt-6">
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-20">

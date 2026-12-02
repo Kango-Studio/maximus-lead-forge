@@ -37,7 +37,7 @@ const FAQ = () => {
   };
 
   return (
-    <section className="section-padding bg-gradient-dark">
+    <section id="faq" className="section-padding bg-gradient-dark scroll-mt-6">
       <div className="max-w-4xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
@@ -99,6 +99,9 @@ const FAQ = () => {
           <p className="text-gray-400 mb-6">
             Fale conosco diretamente pelo WhatsApp e tire todas suas questões
           </p>
+          <a href="#contato" className="btn-primary inline-flex items-center justify-center mb-6">
+            Ir para o formulário
+          </a>
           <div className="flex items-center justify-center gap-2 text-primary font-bold">
             <Zap className="w-5 h-5 animate-pulse" />
             <span>RESPOSTA EM ATÉ 5 MINUTOS</span>

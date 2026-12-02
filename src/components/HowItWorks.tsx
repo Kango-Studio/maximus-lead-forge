@@ -30,7 +30,7 @@ const HowItWorks = () => {
   ];
 
   return (
-    <section className="section-padding bg-gradient-dark">
+    <section id="metodologia" className="section-padding bg-gradient-dark scroll-mt-6">
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
@@ -69,13 +69,6 @@ const HowItWorks = () => {
                 <p className="text-gray-400 leading-relaxed">{step.description}</p>
               </CardContent>
               
-              {/* Arrow for connection (except last item) */}
-              {index < steps.length - 1 && (
-                <div className="hidden lg:block absolute top-1/2 -right-4 transform -translate-y-1/2 z-10">
-                  <div className="w-8 h-0.5 bg-gradient-energy"></div>
-                  <div className="w-0 h-0 border-l-4 border-l-primary border-t-2 border-b-2 border-t-transparent border-b-transparent ml-6 -mt-1"></div>
-                </div>
-              )}
             </Card>
           ))}
         </div>
@@ -88,6 +81,9 @@ const HowItWorks = () => {
           <p className="text-gray-400 mb-6">
             O primeiro passo é sempre o mais importante. Vamos juntos nessa jornada!
           </p>
+          <a href="#contato" className="btn-primary inline-flex items-center justify-center mb-6">
+            Quero minha avaliação
+          </a>
           <div className="flex items-center justify-center gap-2">
             <Zap className="w-5 h-5 text-primary animate-pulse" />
             <span className="text-primary font-bold">MÉTODO TESTADO E APROVADO</span>

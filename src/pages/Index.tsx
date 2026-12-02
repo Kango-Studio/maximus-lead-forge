@@ -11,14 +11,15 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 const Index = () => {
   return (
     <div className="min-h-screen bg-background overflow-x-hidden">
-      <Hero />
-      <About />
-      <Results />
-      <HowItWorks />
-      <Benefits />
-      {/* <Plans /> */}
-      <ContactForm />
-      <FAQ />
+      <main>
+        <Hero />
+        <About />
+        <Results />
+        <HowItWorks />
+        <Benefits />
+        <ContactForm />
+        <FAQ />
+      </main>
       <Footer />
       <WhatsAppButton />
     </div>

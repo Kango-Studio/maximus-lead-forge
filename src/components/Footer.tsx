@@ -1,4 +1,4 @@
-import { Instagram, Facebook, Youtube, MessageCircle, Zap, Shield, Award } from "lucide-react";
+import { Instagram, Zap, Shield, Award } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import logo from "@/assets/logo-maximus.png";
 
@@ -28,13 +28,22 @@ const Footer = () => {
                 Redes Sociais
               </h4>
               <div className="flex gap-4">
-                <a href="#" className="bg-card p-3 rounded-lg hover:bg-primary/10 transition-colors group">
+                <a
+                  href="https://www.instagram.com/maxiimustraining?knvt=MWxpOHRucDZ0Z25pZw=="
+                  target="_blank"
+                  rel="me noopener noreferrer"
+                  aria-label="Instagram da Maximus Training"
+                  className="bg-card p-3 rounded-lg hover:bg-primary/10 transition-colors group"
+                >
                   <Instagram className="w-6 h-6 text-gray-400 group-hover:text-primary" />
                 </a>
-                <a href="#" className="bg-card p-3 rounded-lg hover:bg-primary/10 transition-colors group">
-                  <Facebook className="w-6 h-6 text-gray-400 group-hover:text-primary" />
-                </a>
-                <a href="#" className="bg-card p-3 rounded-lg hover:bg-primary/10 transition-colors group">
+                <a
+                  href="https://wa.me/5531996399607?text=Ol%C3%A1!%20Quero%20transformar%20meu%20corpo%20com%20a%20Maximus%20Training."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="WhatsApp da Maximus Training"
+                  className="bg-card p-3 rounded-lg hover:bg-primary/10 transition-colors group"
+                >
                   <FaWhatsapp className="w-6 h-6 text-gray-400 group-hover:text-primary" />
                 </a>
               </div>
@@ -46,9 +55,8 @@ const Footer = () => {
             <h4 className="font-bold text-lg mb-6">Links Rápidos</h4>
             <ul className="space-y-3">
               <li><a href="#sobre" className="text-gray-400 hover:text-primary transition-colors">Sobre Nós</a></li>
-              <li><a href="#resultados" className="text-gray-400 hover:text-primary transition-colors">Resultados</a></li>
+              <li><a href="#results" className="text-gray-400 hover:text-primary transition-colors">Resultados</a></li>
               <li><a href="#metodologia" className="text-gray-400 hover:text-primary transition-colors">Metodologia</a></li>
-              {/* <li><a href="#planos" className="text-gray-400 hover:text-primary transition-colors">Planos</a></li> */}
               <li><a href="#contato" className="text-gray-400 hover:text-primary transition-colors">Contato</a></li>
               <li><a href="#faq" className="text-gray-400 hover:text-primary transition-colors">FAQ</a></li>
             </ul>
@@ -60,11 +68,20 @@ const Footer = () => {
             <div className="space-y-3">
               <div>
                 <div className="font-semibold text-primary mb-1">WhatsApp</div>
-                <div className="text-gray-400">(31) 99639-9607</div>
+                <a
+                  href="https://wa.me/5531996399607"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-400 hover:text-primary transition-colors"
+                >
+                  (31) 99639-9607
+                </a>
               </div>
               <div>
                 <div className="font-semibold text-primary mb-1">E-mail</div>
-                <div className="text-gray-400">contato@maximustraining.com</div>
+                <a href="mailto:contato@maximustraining.com" className="text-gray-400 hover:text-primary transition-colors break-all">
+                  contato@maximustraining.com
+                </a>
               </div>
               {/* <div>
                 <div className="font-semibold text-primary mb-1">Horário</div>
